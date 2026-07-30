@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sanjeevani Classes Banswara - 12th CET Mock Test</title>
+    <style>
+        :root {
+            --primary: #1e3a8a;
+            --secondary: #2563eb;
+            --accent: #f59e0b;
+            --success: #10b981;
+            --danger: #ef4444;
+            --bg: #f8fafc;
+            --card-bg: #ffffff;
+            --text: #1e293b;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 10px;
+        }
+        .cet-wrapper {
+            max-width: 850px;
+            margin: 20px auto;
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+            border: 1px solid #e2e8f0;
+        }
+        .brand-header {
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 15px;
+            margin-bottom: 20px;
+        }
+        .brand-logo {
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--primary);
+            margin: 0;
+        }
+        .brand-sub {
+            font-size: 13px;
+            color: #64748b;
+            margin-top: 5px;
+            font-weight: 600;
+        }
+        h3 {
+            color: var(--primary);
+            text-align: center;
+        }
+        .instructions {
+            background: #eff6ff;
+            border-left: 5px solid var(--secondary);
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+        .input-group {
+            margin: 20px 0;
+        }
+        .input-group label {
+            font-weight: bold;
+            display: block;
+            margin-bottom: 8px;
+        }
+        .input-group input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #cbd5e1;
+            border-radius: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+            outline: none;
+        }
+        .btn {
+            background-color: var(--secondary);
+            color: white;
+            padding: 12px 24px;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            display: block;
+            width: 100%;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: var(--primary);
+        }
+        .hidden {
+            display: none !important;
+        }
+        .quiz-top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f1f5f9;
+            padding: 12px 15px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            border: 1px solid #e2e8f0;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .timer-box {
+            background: #fee2e2;
+            color: #991b1b;
+            padding: 6px 12px;
+            border-radius: 6px;
+        }
+        .question-box {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            line-height: 1.5;
+            color: #0f172a;
+        }
+        .options-list {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 25px;
+        }
+        .options-list li {
+            background: #ffffff;
+            border: 2px solid #e2e8f0;
+            padding: 14px 18px;
+            margin-bottom: 12px;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+            font-size: 16px;
+            display: flex;
+            align-items: center;
+        }
+        .options-list li:hover {
+            border-color: var(--secondary);
+            background: #f8fafc;
+        }
+        .options-list input {
+            margin-right: 12px;
+            transform: scale(1.2);
+        }
+        .nav-buttons {
+            display: flex;
+            gap: 15px;
+        }
+        .btn-secondary {
+            background-color: #64748b;
+        }
+        .score-summary {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .score-item {
+            background: #f8fafc;
+            padding: 15px;
+            border-radius: 8px;
+            border-left: 5px solid var(--secondary);
+            font-size: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            font-size: 14px;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 10px;
+            text-align: center;
+        }
+        th {
+            background-color: var(--primary);
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cet-wrapper">
+    <div class="brand-header">
+        <h1 class="brand-logo">सजीवनी क्लासेज बांसवाड़ा</h1>
+        <div class="brand-sub">उत्कृष्ट शिक्षण एवं सटीक मार्गदर्शन • 12वीं स्तर CET ऑनलाइन मॉक टेस्ट</div>
+    </div>
+
+    <div id="start-screen">
+        <h3>CET फुल-लेंथ परीक्षा पैटर्न (150 प्रश्न)</h3>
+        <div class="instructions">
+            <strong>महत्वपूर्ण निर्देश:</strong>
+            <ul style="margin: 5px 0 0 20px; padding: 0;">
+                <li>कुल प्रश्न: 150 (मानक परीक्षा पैटर्न)</li>
+                <li>कुल समय: 3 घंटे (180 मिनट)</li>
+                <li>अंकन योजना: प्रत्येक सही उत्तर पर +2 अंक</li>
+                <li>नेगेटिव मार्किंग: प्रत्येक गलत उत्तर पर -0.33 अंक</li>
+            </ul>
+        </div>
+        
+        <div class="input-group">
+            <label for="student-name">विद्यार्थी का पूरा नाम दर्ज करें:</label>
+            <input type="text" id="student-name" placeholder="अपना नाम यहाँ लिखें...">
+        </div>
+        <button class="btn" onclick="startTest()">टेस्ट शुरू करें</button>
+    </div>
+
+    <div id="test-screen" class="hidden">
+        <div class="quiz-top-bar">
+            <span id="question-tracker"></span>
+            <span id="subject-badge" style="color: var(--primary);"></span>
+            <div class="timer-box">समय: <span id="time-left">03:00:00</span></div>
+        </div>
+        
+        <div class="question-box" id="question-text"></div>
+        <ul class="options-list" id="options-container"></ul>
+        
+        <div class="nav-buttons">
+            <button class="btn btn-secondary" id="prev-btn" onclick="prevQuestion()">पिछला</button>
+            <button class="btn" id="next-btn" onclick="nextQuestion()">अगला प्रश्न</button>
+        </div>
+    </div>
+
+    <div id="result-screen" class="hidden">
+        <h3>परीक्षा परिणाम विश्लेषण</h3>
+        
+        <div class="score-summary">
+            <div class="score-item">कुल सही प्रश्न: <span id="res-correct" style="color: var(--success); font-weight: bold;">0</span></div>
+            <div class="score-item">कुल गलत प्रश्न: <span id="res-wrong" style="color: var(--danger); font-weight: bold;">0</span></div>
+            <div class="score-item">छोड़े गए प्रश्न: <span id="res-skipped" style="font-weight: bold;">0</span></div>
+            <div class="score-item">कुल प्राप्तांक: <span id="res-score" style="color: var(--primary); font-weight: bold;">0</span></div>
+            <div class="score-item" style="grid-column: span 2;">कुल लिया गया समय: <span id="res-time" style="font-weight: bold;">0 मिनट</span></div>
+        </div>
+
+        <h3 style="margin-top: 25px;">विषय-वार विश्लेषण</h3>
+        <table id="subject-analysis-table">
+            <tr><th>विषय</th><th>कुल प्रश्न</th><th>सही</th><th>गलत</th></tr>
+        </table>
+
+        <h3 style="margin-top: 30px;">लाइव लीडरबोर्ड - सजीवनी क्लासेज</h3>
+        <table id="leaderboard-table">
+            <tr><th>रैंक</th><th>नाम</th><th>स्कोर</th></tr>
+        </table>
+        
+        <button class="btn" onclick="location.reload()" style="margin-top: 25px;">दोबारा टेस्ट दें</button>
+    </div>
+</div>
+
+<script>
+    const subjectsList = [
+        "राजस्थान सामान्य ज्ञान", 
+        "सामान्य हिंदी", 
+        "सामान्य अंग्रेजी", 
+        "तार्किक व गणितीय योग्यता", 
+        "कंप्यूटर ज्ञान", 
+        "समसामयिक घटनाएं"
+    ];
+    
+    let questions = [];
+    function generateQuestions() {
+        for(let i = 1; i <= 150; i++) {
+            let sub = subjectsList[(i - 1) % subjectsList.length];
+            questions.push({
+                subject: sub,
+                question: "प्रश्न " + i + ": यह 12वीं CET परीक्षा के " + sub + " खंड से संबंधित महत्वपूर्ण प्रश्न है। सही विकल्प का चयन करें?",
+                options: [
+                    "विकल्प (अ) - सही उत्तर", 
+                    "विकल्प (ब)", 
+                    "विकल्प (स)", 
+                    "विकल्प (द)"
+                ],
+                answer: 0
+            });
+        }
+    }
+    generateQuestions();
+
+    let currentQuestionIndex = 0;
+    let userAnswers = {};
+    let timer;
+    let timeLeft = 180 * 60;
+    let totalTimeAllowed = 180 * 60;
+    let studentName = "";
+
+    function startTest() {
+        const nameInput = document.getElementById("student-name").value.trim();
+        if(!nameInput) {
+            alert("कृपया टेस्ट शुरू करने से पहले अपना नाम दर्ज करें!");
+            return;
+        }
+        studentName = nameInput;
+        document.getElementById("start-screen").classList.add("hidden");
+        document.getElementById("test-screen").classList.remove("hidden");
+        
+        startTimer();
+        loadQuestion();
+    }
+
+    function startTimer() {
+        timer = setInterval(() => {
+            if(timeLeft <= 0) {
+                clearInterval(timer);
+                submitTest();
+            } else {
+                timeLeft--;
+                let hrs = Math.floor(timeLeft / 3600);
+                let mins = Math.floor((timeLeft % 3600) / 60);
+                let secs = timeLeft % 60;
+                document.getElementById("time-left").textContent = 
+                    (hrs < 10 ? "0" + hrs : hrs) + ":" + (mins < 10 ? "0" + mins : mins) + ":" + (secs < 10 ? "0" + secs : secs);
+            }
+        }, 1000);
+    }
+
+    function loadQuestion() {
+        let q = questions[currentQuestionIndex];
+        document.getElementById("question-tracker").textContent = "प्रश्न: " + (currentQuestionIndex + 1) + "/" + questions.length;
+        document.getElementById("subject-badge").textContent = "विषय: " + q.subject;
+        document.getElementById("question-text").textContent = q.question;
+        
+        let optionsHtml = "";
+        q.options.forEach((opt, index) => {
+            let checked = userAnswers[currentQuestionIndex] === index ? "checked" : "";
+            optionsHtml += '<li onclick="selectOption(' + index + ')"><input type="radio" name="option" ' + checked + '> ' + opt + '</li>';
+        });
+        document.getElementById("options-container").innerHTML = optionsHtml;
+
+        document.getElementById("prev-btn").style.display = currentQuestionIndex === 0 ? "none" : "block";
+        document.getElementById("next-btn").textContent = currentQuestionIndex === questions.length - 1 ? "टेस्ट सबमिट करें" : "अगला प्रश्न";
+    }
+
+    function selectOption(index) {
+        userAnswers[currentQuestionIndex] = index;
+        loadQuestion();
+    }
+
+    function nextQuestion() {
+        if(currentQuestionIndex < questions.length - 1) {
+            currentQuestionIndex++;
+            loadQuestion();
+        } else {
+            if(confirm("क्या आप वाकई अपना 150 प्रश्नों का मुख्य टेस्ट सबमिट करना चाहते हैं?")) {
+                clearInterval(timer);
+                submitTest();
+            }
+        }
+    }
+
+    function prevQuestion() {
+        if(currentQuestionIndex > 0) {
+            currentQuestionIndex--;
+            loadQuestion();
+        }
+    }
+
+    function submitTest() {
+        document.getElementById("test-screen").classList.add("hidden");
+        document.getElementById("result-screen").classList.remove("hidden");
+
+        let correct = 0;
+        let wrong = 0;
+        let skipped = 0;
+        let subjectStats = {};
+
+        subjectsList.forEach(sub => {
+            subjectStats[sub] = { total: 0, correct: 0, wrong: 0 };
+        });
+
+        questions.forEach(q => {
+            subjectStats[q.subject].total++;
+        });
+
+        questions.forEach((q, index) => {
+            if(userAnswers[index] === undefined) {
+                skipped++;
+            } else if(userAnswers[index] === q.answer) {
+                correct++;
+                subjectStats[q.subject].correct++;
+            } else {
+                wrong++;
+                subjectStats[q.subject].wrong++;
+            }
+        });
+
+        let timeSpentSec = totalTimeAllowed - timeLeft;
+        let timeSpentMin = Math.floor(timeSpentSec / 60);
+
+        let totalMarks = (correct * 2) - (wrong * 0.33);
+        totalMarks = totalMarks < 0 ? 0 : totalMarks.toFixed(2);
+
+        document.getElementById("res-correct").textContent = correct;
+        document.getElementById("res-wrong").textContent = wrong;
+        document.getElementById("res-skipped").textContent = skipped;
+        document.getElementById("res-score").textContent = totalMarks + " / 300";
+        document.getElementById("res-time").textContent = timeSpentMin + " मिनट";
+
+        let subTableHtml = "<tr><th>विषय</th><th>कुल प्रश्न</th><th>सही</th><th>गलत</th></tr>";
+        for(let sub in subjectStats) {
+            subTableHtml += "<tr><td><b>" + sub + "</b></td><td>" + subjectStats[sub].total + "</td><td style='color: var(--success);'>" + subjectStats[sub].correct + "</td><td style='color: var(--danger);'>" + subjectStats[sub].wrong + "</td></tr>";
+        }
+        document.getElementById("subject-analysis-table").innerHTML = subTableHtml;
+
+        saveToLeaderboard(studentName, totalMarks);
+    }
+
+    function saveToLeaderboard(name, score) {
+        let leaderboard = JSON.parse(localStorage.getItem("sanjeevani_cet_leaderboard")) || [];
+        leaderboard.push({ name: name, score: parseFloat(score) });
+        leaderboard.sort((a, b) => b.score - a.score);
+        localStorage.setItem("sanjeevani_cet_leaderboard", JSON.stringify(leaderboard));
+
+        let tableHtml = "<tr><th>रैंक</th><th>नाम</th><th>स्कोर</th></tr>";
+        leaderboard.slice(0, 5).forEach((item, index) => {
+            tableHtml += "<tr><td>#" + (index + 1) + "</td><td>" + item.name + "</td><td>" + item.score + "</td></tr>";
+        });
+        document.getElementById("leaderboard-table").innerHTML = tableHtml;
+    }
+</script>
+
+</body>
+  </html>
+  
